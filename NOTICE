@@ -1,0 +1,13 @@
+Spotifast Controller is a modified version of Spotify Controller.
+
+Original project: https://github.com/NarkAgni/spotify-controller
+Original author: NarkAgni, Copyright (C) 2026
+Based on commit: 640d3f6a5fe26e78bb75a58c64538ec1804ca7e0
+License: GNU GPL version 3 or later (see LICENSE).
+
+Modifications: dedicated Spotifast MPRIS backend, asynchronous D-Bus
+lifecycle and position tracking, Spotifast track URI handling, isolated
+settings/storage, GNOME 50 integration, packaging and automated tests.
+
+Neither this extension nor its original project is affiliated with Spotify
+AB. This extension is not an official Spotifast project.

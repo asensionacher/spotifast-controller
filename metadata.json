@@ -1,0 +1,8 @@
+{
+  "name": "Spotifast Controller",
+  "description": "Control Spotifast from the top panel, with album art, synchronized lyrics, local playlists, favorites and customizable playback controls. Requires Spotifast's MPRIS interface. Not affiliated with Spotifast or Spotify.",
+  "uuid": "spotifast-controller@asensionacher",
+  "settings-schema": "org.gnome.shell.extensions.spotifast-controller",
+  "shell-version": ["50"],
+  "version": 1
+}
